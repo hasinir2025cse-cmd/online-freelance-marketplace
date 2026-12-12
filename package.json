@@ -1,23 +1,24 @@
 {
-  "name": "online-freelance-marketplace",
-  "version": "1.0.0",
-  "description": "On online platform that connects clients with freelancers. Clients can post tasks and project requirements, while freelancers can browse available tasks and apply for them. Clients can accept or reject applications and track project progress. Admin manages users, tasks, and overall platform activities.",
-  "license": "ISC",
-  "author": "hasini",
-  "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "dependencies": {
-    "bcrypt": "^6.0.0",
-    "cors": "^2.8.6",
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0",
-    "express-rate-limit": "^8.7.5",
-    "helmet": "^8.3.1",
-    "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.13.2",
-    "nodemon": "^3.1.14"
-  }
+    "name":  "online-freelance-marketplace",
+    "version":  "1.0.0",
+    "description":  "On online platform that connects clients with freelancers. Clients can post tasks and project requirements, while freelancers can browse available tasks and apply for them. Clients can accept or reject applications and track project progress. Admin manages users, tasks, and overall platform activities.",
+    "license":  "ISC",
+    "author":  "hasini",
+    "type":  "commonjs",
+    "main":  "index.js",
+    "scripts":  {
+                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1",
+                    "start":  "vite build \u0026\u0026 vite preview --host 0.0.0.0 --port $PORT"
+                },
+    "dependencies":  {
+                         "bcrypt":  "^6.0.0",
+                         "cors":  "^2.8.6",
+                         "dotenv":  "^18.0.10",
+                         "express":  "^5.3.0",
+                         "express-rate-limit":  "^8.7.5",
+                         "helmet":  "^8.3.1",
+                         "jsonwebtoken":  "^9.0.3",
+                         "mongoose":  "^9.13.2",
+                         "nodemon":  "^3.1.14"
+                     }
 }
