@@ -1,0 +1,29 @@
+1. Decide No of Roles
+     Client --->
+     Freelancer --->
+
+2. Decide the Routes for Each User
+     /register ---> Register a new Client or Freelancer
+     /login ---> Login user and generate JWT token
+     /projects ---> Show all available projects in DB
+     /projects/:category ---> Search projects by specific category
+     /addproject ---> Post a new project (Client)
+     /apply ---> Apply/Bid for a project (Freelancer)
+     /myapplications ---> View applied projects
+
+3. Deciding the methods for Each Routes
+     /register ------- POST --- Store the user data in DB
+     /login ---------- POST --- Validate a user
+     /projects ------- GET ---- See all projects available in database
+     /projects/:id --- GET ---- Get a specific project
+     /addproject ----- POST --- Add a new project to database
+     /apply ---------- POST --- Submit proposal for a project
+
+4. Deciding Security
+     1. For Register and Login Routes, we will use bcrypt password hashing & JWT Authentication.
+     2. For all other routes, we will use the JWT token to validate the user.
+
+5. Deciding Database Collections
+     1. Users Collection ---> to store Client and Freelancer data
+     2. Projects Collection ---> to store all freelance projects available in the database
+     3. Proposals Collection ---> to store bids/applications submitted by freelancers
